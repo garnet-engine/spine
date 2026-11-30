@@ -1,8 +1,8 @@
-@[Link(ldflags: "#{__DIR__}/../../native/libgarnet-spine.a")]
 {% if flag?(:darwin) %}
+  @[Link(ldflags: "#{__DIR__}/../../native/libgarnet-spine.a")]
   @[Link("c++")]
 {% else %}
-  @[Link("stdc++")]
+  @[Link(ldflags: "#{__DIR__}/../../native/libgarnet-spine.a -lstdc++")]
 {% end %}
 lib GarnetSpine
   fun asset_new = gs_asset_new(json : UInt8*, atlas : UInt8*, error : UInt8*, capacity : Int32) : Void*
