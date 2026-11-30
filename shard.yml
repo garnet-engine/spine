@@ -1,0 +1,13 @@
+name: garnet-spine
+version: 0.1.0
+crystal: ">= 1.19.1"
+description: Spine 4.2 evaluation and immutable backend-neutral render snapshots
+# The bundled runtime has its own license; see native/vendor/LICENSE.
+license: Spine-Runtimes
+scripts:
+  postinstall: make -C native
+dependencies:
+  garnet-jobs:
+    path: ../jobs
+  garnet-graphics:
+    path: ../graphics

@@ -1,0 +1,10 @@
+{
+  "skeleton":{"spine":"4.2.22"},
+  "bones":[{"name":"root"},{"name":"hand","parent":"root","x":10,"y":20}],
+  "slots":[{"name":"clip","bone":"hand","attachment":"clip"},{"name":"image","bone":"hand","attachment":"tile"}],
+  "skins":[{"name":"default","attachments":{
+    "clip":{"clip":{"type":"clipping","end":"image","vertexCount":4,"vertices":[0,-4,4,-4,4,4,0,4]}},
+    "image":{"tile":{"width":8,"height":8}}
+  }}],
+  "animations":{}
+}

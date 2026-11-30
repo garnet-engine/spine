@@ -1,0 +1,6 @@
+page.png
+size: 8, 8
+filter: Nearest, Nearest
+pma: false
+tile
+bounds: 0, 0, 8, 8

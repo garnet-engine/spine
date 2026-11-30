@@ -1,0 +1,10 @@
+{
+  "skeleton":{"spine":"4.2.22"},
+  "bones":[{"name":"root"},{"name":"hand","parent":"root","x":10,"y":20}],
+  "slots":[{"name":"image","bone":"hand","attachment":"tile"}],
+  "skins":[{"name":"default","attachments":{"image":{"tile":{
+    "type":"mesh","uvs":[0,1,1,1,1,0,0,0],"triangles":[0,1,2,2,3,0],
+    "vertices":[1,1,-4,-4,1,1,1,4,-4,1,1,1,4,4,1,1,1,-4,4,1],"hull":4
+  }}}}],
+  "animations":{"bend":{"attachments":{"default":{"image":{"tile":{"deform":[{}, {"time":1,"vertices":[4,0,0,0,0,0,0,0]}]}}}}}}
+}

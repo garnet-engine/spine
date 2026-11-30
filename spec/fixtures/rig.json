@@ -1,0 +1,11 @@
+{
+  "skeleton": {"spine": "4.2.22"},
+  "bones": [{"name":"root"}, {"name":"hand","parent":"root","x":10,"y":20}],
+  "slots": [{"name":"image","bone":"hand","attachment":"tile"}],
+  "skins": [{"name":"default","attachments":{"image":{"tile":{"width":8,"height":8}}}}],
+  "events": {"step":{"int":7,"string":"foot"}},
+  "animations": {
+    "move":{"bones":{"hand":{"translate":[{"x":0},{"time":1,"x":20}]}},"events":[{"time":0.25,"name":"step"}]},
+    "idle":{}
+  }
+}

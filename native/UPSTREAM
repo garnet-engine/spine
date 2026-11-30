@@ -1,0 +1,5 @@
+https://github.com/EsotericSoftware/spine-runtimes
+branch: 4.2
+commit: 5cb78e77d3711ddcd80c7bd043bb11cf70fcc88c
+Vendored: spine-cpp/spine-cpp/include, spine-cpp/spine-cpp/src, LICENSE
+Sources are unmodified. The Spine Runtimes License applies to the vendor tree.
