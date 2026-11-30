@@ -8,6 +8,8 @@ scripts:
   postinstall: make -C native
 dependencies:
   garnet-jobs:
-    path: ../jobs
+    github: garnet-engine/jobs
+    branch: main
   garnet-graphics:
-    path: ../graphics
+    github: garnet-engine/graphics
+    branch: main
