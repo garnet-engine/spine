@@ -1,6 +1,8 @@
 /lib/
 /native/*.a
 /native/**/*.o
+/native/*.lib
+/native/**/*.obj
 
 /docs/
 /doc/

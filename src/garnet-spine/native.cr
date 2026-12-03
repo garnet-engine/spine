@@ -1,6 +1,8 @@
 {% if flag?(:darwin) %}
   @[Link(ldflags: "#{__DIR__}/../../native/libgarnet-spine.a")]
   @[Link("c++")]
+{% elsif flag?(:win32) %}
+  @[Link(ldflags: "#{__DIR__}/../../native/garnet-spine.lib")]
 {% else %}
   @[Link(ldflags: "#{__DIR__}/../../native/libgarnet-spine.a -lstdc++")]
 {% end %}
