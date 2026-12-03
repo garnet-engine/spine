@@ -25,7 +25,9 @@ asset sandbox.
 ## Use
 
 Run `make -C native -j6` (also run by the shard's postinstall hook). The native
-build needs a C++11 compiler and archiver. The workspace supports local path
+build needs a C++11 compiler and archiver. On Windows (x64) it builds
+`native/garnet-spine.lib` with MSVC (`cl` and `lib`, dynamic CRT): run it from a
+Developer Command Prompt with GNU make on `PATH` (`choco install make`). The workspace supports local path
 dependencies; add `garnet-spine` with `path: ../spine` to the consuming shard.
 
 ```crystal
